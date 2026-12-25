@@ -1,0 +1,8 @@
+# Keep the API key out of the image. Pass it in with: docker run --env-file .env
+.env
+
+.venv/
+__pycache__/
+.git/
+.idea/
+*.zip
